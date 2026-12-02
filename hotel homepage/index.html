@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Druk Valley Lodge | Hotel in Phuntsholing</title>
+  <meta name="description" content="Rooms, dining and bookings at Druk Valley Lodge, Phuntsholing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">STAR Hotel</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#rooms">Rooms</a>
+      <a href="#dining">Dining</a>
+      <a href="#book">Book</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>An organic experience of Sarpang Tar</h1>
+      <p>Twenty-four rooms, one kitchen, and a front desk that answers at any hour.</p>
+      <a class="btn" href="#book">Check availability</a>
+    </section>
+
+    <section id="rooms" class="section">
+      <h2>Rooms</h2>
+      <div class="filters" role="group" aria-label="Filter rooms">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="single">Single</button>
+        <button class="chip" data-filter="double">Double</button>
+        <button class="chip" data-filter="suite">Suite</button>
+      </div>
+      <div class="room-grid" id="roomGrid">
+        <article class="room" data-type="single">
+          <h3>Standard Single</h3>
+          <p>Queen bed, desk, hot shower. Faces the courtyard.</p>
+          <p class="price">Nu. 2,200 / night</p>
+        </article>
+        <article class="room" data-type="double">
+          <h3>Deluxe Double</h3>
+          <p>Two beds or one king, balcony toward the hills.</p>
+          <p class="price">Nu. 3,500 / night</p>
+        </article>
+        <article class="room" data-type="double">
+          <h3>Family Double</h3>
+          <p>Sleeps four, with a small sitting area.</p>
+          <p class="price">Nu. 4,200 / night</p>
+        </article>
+        <article class="room" data-type="suite">
+          <h3>Valley Suite</h3>
+          <p>Bedroom, lounge, bathtub, and a private terrace.</p>
+          <p class="price">Nu. 6,800 / night</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="dining" class="section alt">
+      <h2>Dining</h2>
+      <ul class="menu">
+        <li><span>Ema datshi with red rice</span><span>Nu. 320</span></li>
+        <li><span>Phaksha paa</span><span>Nu. 480</span></li>
+        <li><span>Chicken momo (8 pieces)</span><span>Nu. 250</span></li>
+        <li><span>Suja or ginger tea</span><span>Nu. 60</span></li>
+      </ul>
+      <p>Breakfast is served 6:30 to 10:00. Dinner ends at 21:30.</p>
+    </section>
+
+    <section id="book" class="section">
+      <h2>Book a room</h2>
+      <form id="bookingForm" novalidate>
+        <label>Full name
+          <input type="text" id="name" required>
+        </label>
+        <label>Email
+          <input type="email" id="email" required>
+        </label>
+        <label>Room
+          <select id="roomType" required>
+            <option value="">Choose a room</option>
+            <option value="2200">Standard Single - Nu. 2,200</option>
+            <option value="3500">Deluxe Double - Nu. 3,500</option>
+            <option value="4200">Family Double - Nu. 4,200</option>
+            <option value="6800">Valley Suite - Nu. 6,800</option>
+          </select>
+        </label>
+        <label>Check-in
+          <input type="date" id="checkin" required>
+        </label>
+        <label>Check-out
+          <input type="date" id="checkout" required>
+        </label>
+        <button class="btn" type="submit">Reserve</button>
+        <p id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <p>Druk Valley Lodge, Phuntsholing, Chukha, Bhutan</p>
+    <p>Phone +975 5 000 000 | stay@drukvalleylodge.example</p>
+    <p>&copy; <span id="year"></span> Druk Valley Lodge</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
